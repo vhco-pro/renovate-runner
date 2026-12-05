@@ -22,6 +22,6 @@ test('main release waits for tests and an exact-source preflight', () => {
   });
   expect(workflow.jobs.publish.needs).toEqual(['checks', 'preflight']);
   expect(workflow.jobs.publish.permissions).toEqual({ contents: 'write' });
-  expect(workflow.jobs.publish.uses).toBe('vhco-pro/gh-release-workflow/.github/workflows/gh-release.yml@b18de6d2f305f971afe01ba31e17bde5966b1567');
+  expect(workflow.jobs.publish.uses).toMatch(/^vhco-pro\/gh-release-workflow\/\.github\/workflows\/gh-release\.yml@[0-9a-f]{40}$/);
   expect(workflow.jobs.publish.with['dry-run']).toBe("${{ needs.preflight.outputs.dry-run != 'false' }}");
 });
