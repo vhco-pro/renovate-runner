@@ -46,7 +46,7 @@ jobs:
     needs: [checks, preflight]
     permissions:
       contents: write
-    uses: vhco-pro/gh-release-workflow/.github/workflows/gh-release.yml@154a24963121fb6d6eb5c65fee2ca99a5bbec059 # v0.1.4
+    uses: vhco-pro/gh-release-workflow/.github/workflows/gh-release.yml@03a4425c7eacc70a6ab51a36b25097f02cbe8b5f # v0.1.5
     with:
       runs-on: ubuntu-24.04
       dry-run: ${{ needs.preflight.outputs.dry-run != 'false' }}
