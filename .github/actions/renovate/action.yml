@@ -83,7 +83,7 @@ runs:
       with:
         token: ${{ steps.token.outputs.token }}
         configurationFile: ${{ steps.prepare.outputs.config-file }}
-        renovate-image: ghcr.io/renovatebot/renovate:44.264.1-full@sha256:65aafc5b9bd6e6c5671fe1c90bc51bf5abd9d81ee438b69e36e41119bf2e5671
+        renovate-image: ghcr.io/renovatebot/renovate:45.54.4-full@sha256:d1c1a875921308d9f2cee1f505ec0fb781d1df9a24c09b9e94e1b47034dcd1ee
         mount-docker-socket: 'false'
         docker-user: ${{ steps.prepare.outputs.docker-user }}
         docker-volumes: ${{ steps.prepare.outputs.work-dir }}:/tmp
