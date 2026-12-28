@@ -1,7 +1,7 @@
 # Repository instructions
 
 Read the shared engineering conventions at
-https://github.com/vhco-pro/docs/blob/0c983f6793bfe35eb96ae95ad0c361c6200af44f/AGENTS.md
+https://github.com/vhco-pro/docs/blob/6be2e0614b4d69c778986319dc45a211855e3800/AGENTS.md
 and follow the relevant task routes.
 Read conventions/documentation.md and guides/humanize-prose.md before prose edits.
 Software features follow conventions/feature-documents.md and the installed vh-adlc lifecycle.
