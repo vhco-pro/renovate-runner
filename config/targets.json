@@ -8,6 +8,7 @@
     "vhco-pro/pwsh-ci-action",
     "vhco-pro/3d-assets-gen",
     "vhco-pro/docs",
-    "vhco-pro/short-links"
+    "vhco-pro/short-links",
+    "vhco-pro/terraform-provider-garage"
   ]
 }
